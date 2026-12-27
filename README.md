@@ -6,6 +6,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://t.me/AnodE_IdeaS"><b>Telegram Channel · @AnodE_IdeaS</b></a>
+</p>
+
 ## Projects
 
 | Project | What it is | Platforms | Latest |
@@ -33,5 +37,7 @@
 | پروژه‌ی [**AnodE**](https://github.com/AnodE-IdeaS/anode) | کلاینت پروکسی چندسکویی با چیدمان سبک ⁦Shadowrocket⁩، انتخاب فوری سرور پیش از اتصال، نمایش مصرف و سازگاری کامل با پروتکل‌های پنل آنود | اندروید، ⁦iOS⁩، ویندوز، مک، لینوکس، ⁦OpenWrt⁩ و تلویزیون ال‌جی (⁦webOS⁩) | [دانلود](https://github.com/AnodE-IdeaS/anode/releases/latest) |
 | پروژه‌ی [**AnodE Panel**](https://github.com/AnodE-IdeaS/anode-panel) | پنل تحت وب سرور پروکسی بر پایه‌ی ⁦S-UI⁩ و ⁦`sing-box`⁩ همراه با **⁦mieru⁩**، **⁦Sudoku⁩**، **⁦TrustTunnel⁩**، **⁦CottenDNS⁩**، **⁦Soar⁩**، **پروکسی تلگرام**، مسیریابی ایران و صفحه‌ی اختصاصی کاربر | لینوکس (⁦`amd64`⁩ و ⁦`arm64`⁩) | [دانلود](https://github.com/AnodE-IdeaS/anode-panel/releases/latest) |
 | پروژه‌ی [**AnodE WhisperX**](https://github.com/AnodE-IdeaS/anode-whisperx) | زیرنویس‌ساز و مترجم عصبی کاملاً آفلاین برای ویدیوهای **فارسی**، **انگلیسی** و **ترکی** با موتورهای ⁦`whisper.cpp`⁩، ⁦`Silero VAD`⁩ و ⁦`llama.cpp`⁩ | ویندوز، مک و لینوکس (⁦`x64`⁩ و ⁦`arm64`⁩) | [دانلود](https://github.com/AnodE-IdeaS/anode-whisperx/releases/latest) |
+
+کانال رسمی تلگرام برای دریافت آخرین انتشارها و به‌روزرسانی‌ها: [**⁦@AnodE_IdeaS⁩**](https://t.me/AnodE_IdeaS)
 
 </div>
