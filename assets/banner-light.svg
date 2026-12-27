@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="AnodE IdeaS">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="lg1" cx="18%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity=".14"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lg2" cx="84%" cy="32%" r="32%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="llegA" x1="12" y1="52" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="40%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="llegHi" x1="16" y1="48" x2="36" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5F3FC" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#F0F9FF" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="lr1" x1="11" y1="30" x2="48" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="lr2" x1="15" y1="51" x2="55" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#F59E0B"/>
+      <stop offset="65%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="lline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0284C7" stop-opacity=".45"/>
+      <stop offset="70%" stop-color="#7C3AED" stop-opacity=".40"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="22" fill="url(#lbg)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#lg1)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#lg2)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="21" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <g fill="#64748B" fill-opacity=".14">
+    <circle cx="960" cy="56" r="2"/><circle cx="1000" cy="56" r="2"/><circle cx="1040" cy="56" r="2"/><circle cx="1080" cy="56" r="2"/><circle cx="1120" cy="56" r="2"/>
+    <circle cx="960" cy="96" r="2"/><circle cx="1000" cy="96" r="2"/><circle cx="1040" cy="96" r="2"/><circle cx="1080" cy="96" r="2"/><circle cx="1120" cy="96" r="2"/>
+    <circle cx="960" cy="136" r="2"/><circle cx="1000" cy="136" r="2"/><circle cx="1040" cy="136" r="2"/><circle cx="1080" cy="136" r="2"/><circle cx="1120" cy="136" r="2"/>
+    <circle cx="960" cy="176" r="2"/><circle cx="1000" cy="176" r="2"/><circle cx="1040" cy="176" r="2"/><circle cx="1080" cy="176" r="2"/><circle cx="1120" cy="176" r="2"/>
+    <circle cx="960" cy="216" r="2"/><circle cx="1000" cy="216" r="2"/><circle cx="1040" cy="216" r="2"/><circle cx="1080" cy="216" r="2"/><circle cx="1120" cy="216" r="2"/>
+  </g>
+
+  <g transform="translate(88, 60) scale(2.5)">
+    <rect width="64" height="64" rx="16" fill="#0F172A" stroke="#334155" stroke-opacity=".45" stroke-width="1.2"/>
+    <path d="M14 51 L29.2 13.8 C30.4 10.8 33.6 10.8 34.8 13.8 L50 51" fill="none" stroke="url(#llegA)" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 47.5 L29.8 14.5 C30.6 12.6 32.4 12.3 33.4 13.6" fill="none" stroke="url(#llegHi)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M14.5 51 C24.5 46 34.5 36.5 54 24.5" fill="none" stroke="url(#lr2)" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M13 36.5 C9.5 30 16.5 25.5 26 30.5 C32.5 34 38 39 45.5 36" fill="none" stroke="url(#lr1)" stroke-width="4.8" stroke-linecap="round"/>
+    <circle cx="33.2" cy="36.2" r="2.8" fill="#FEF9C3"/>
+  </g>
+
+  <text x="292" y="132" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="60" font-weight="750" letter-spacing="-1.2" fill="#0F172A">
+    Anod<tspan fill="#0284C7">E</tspan> Idea<tspan fill="#D97706">S</tspan>
+  </text>
+
+  <text x="294" y="176" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21" font-weight="450" fill="#475569">
+    Open-source privacy networking &amp; offline AI tools &#8212; built for everyday speed and clarity.
+  </text>
+
+  <g transform="translate(294, 200)" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="0" y="0" width="128" height="30" rx="15" fill="#0284C7" fill-opacity=".10" stroke="#0284C7" stroke-opacity=".30"/>
+    <text x="64" y="20" text-anchor="middle" fill="#0369A1">AnodE Client</text>
+
+    <rect x="142" y="0" width="134" height="30" rx="15" fill="#7C3AED" fill-opacity=".10" stroke="#7C3AED" stroke-opacity=".30"/>
+    <text x="209" y="20" text-anchor="middle" fill="#6D28D9">AnodE Panel</text>
+
+    <rect x="290" y="0" width="154" height="30" rx="15" fill="#D97706" fill-opacity=".10" stroke="#D97706" stroke-opacity=".30"/>
+    <text x="367" y="20" text-anchor="middle" fill="#B45309">AnodE WhisperX</text>
+  </g>
+
+  <rect x="64" y="262" width="1072" height="2" rx="1" fill="url(#lline)"/>
+</svg>
